@@ -1,0 +1,22 @@
+{
+  "name": "webcae-mcp",
+  "version": "1.0.0",
+  "description": "Public Model Context Protocol (MCP) stdio adapter for WebCAE — 29 typed tools for FEA, parametric 3D CAD (build123d/STEP), Mortar contact, and 3D CFD simulation.",
+  "type": "module",
+  "main": "src/index.mjs",
+  "bin": {
+    "webcae-mcp": "./src/index.mjs"
+  },
+  "scripts": {
+    "start": "node src/index.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "license": "MIT",
+  "homepage": "https://www.webcae.com/en/docs/mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AlexeySmerdov/webcae-mcp.git"
+  }
+}
