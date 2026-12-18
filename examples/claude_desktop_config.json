@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "webcae": {
+      "command": "node",
+      "args": ["/path/to/webcae/mcp-bridge/server.mjs"]
+    }
+  }
+}
