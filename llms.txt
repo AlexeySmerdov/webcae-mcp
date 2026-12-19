@@ -1,6 +1,6 @@
 # WebCAE
 
-> WebCAE is a browser-based and native desktop Finite Element Analysis (FEA) and 3D Computational Fluid Dynamics (CFD) platform with a 29-tool Model Context Protocol (MCP) server for AI agents, 134 interactive simulation showcase cases, 40 NAFEMS and analytical verification benchmarks, and free Academy certification tracks.
+> WebCAE is a browser-based and native desktop Finite Element Analysis (FEA) and 3D Computational Fluid Dynamics (CFD) platform with a 30-tool Model Context Protocol (MCP) server for AI agents, 134 interactive simulation showcase cases, 40 NAFEMS and analytical verification benchmarks, and free Academy certification tracks.
 
 WebCAE compiles its C++ finite-element engine to WebAssembly (WASM) so engineers can import STEP/IGES/Parasolid CAD files, generate meshes, run structural/thermal/modal analyses, and inspect 3D results directly in the browser without uploading proprietary geometry to third-party cloud queues. For large industrial assemblies (1.5M+ DOFs), nonlinear Mortar contact with Coulomb friction, and 3D CFD (SU2 RANS, Sliding Mesh, Free Rotor, ALE), WebCAE scales seamlessly to offline Native Desktop Pro builds (Windows, macOS, Linux) and dedicated compute.
 
@@ -12,7 +12,7 @@ Full machine-readable technical reference: [llms-full.txt](https://www.webcae.co
 - **Languages:** English (`/en`), Russian (`/ru`), Spanish (`/es`), plus Reference Manual in Chinese (`/en/docs/reference/zh`)
 - **Interactive Showcase:** 134 pre-solved 3D FEA & CFD engineering cases (including 10 3D CFD studies) openable in 1 click
 - **Verification Suite:** 40 NAFEMS & analytical benchmarks with published error metrics
-- **AI Agent Integration:** 29 strictly typed MCP tools across 6 workflow groups + 13 MCP guides (Claude Desktop, Cursor, Google Antigravity)
+- **AI Agent Integration:** 30 strictly typed MCP tools across 6 workflow groups + 13 MCP guides (Claude Desktop, Cursor, Google Antigravity)
 - **WebCAE Academy:** 4 free engineering courses with certification (WebCAE 101, Mechanics of Materials, Geomechanics, Composites)
 - **Pricing & Access:**
   - **Web Sandbox ($0):** Free browser access (WebAssembly, up to ~150k–300k DOFs, unlimited browser projects, local privacy, registration required)
@@ -25,19 +25,19 @@ Full machine-readable technical reference: [llms-full.txt](https://www.webcae.co
 - **Elements & Meshing:** 1D Timoshenko beams & trusses, 2D MITC4 & Mindlin–Reissner shells, 3D solids (Tet4, Tet10, Hex8, Hex20, Hex27, Wedge6, Pyr5), Netgen meshing, structured multi-block hex, boundary layer inflation, local mesh refinement
 - **Structural & Multiphysics Solvers:** Linear & nonlinear statics, large deformation, plasticity, hyperelasticity, Mortar contact (bonded, frictionless, frictional, thermal, cohesive), modal vibration, eigenvalue buckling, steady-state & transient thermal, thermoelasticity, response spectrum (SP 14 / ASCE 7), harmonic analysis, implicit & explicit dynamics, composites (CLT/Tsai-Wu), geomechanics, 1-way/2-way FSI, electro-thermo-mechanics (ETM), vibroacoustics, 3D fracture (J/K)
 - **3D CFD (SU2 FVM):** Incompressible & compressible RANS (k-ω SST, Spalart–Allmaras, laminar), rotating zones (Sliding Mesh), Free Rotor 1-DOF FSI, elastic ALE deforming meshes
-- **Automation & AI:** Built-in DSL scripting language and 29-tool Model Context Protocol (MCP) server for autonomous CAD → Mesh → Contact → Solve → Probe → Screenshot loops
+- **Automation & AI:** Built-in DSL scripting language and 30-tool Model Context Protocol (MCP) server for autonomous CAD → Mesh → Contact → Solve → Probe → Screenshot loops
 
 ## How WebCAE Compares
 
-- **vs. SimScale:** SimScale runs on external cloud queues and makes free Community projects public. WebCAE solves in-browser via WebAssembly on the user's own hardware (keeping CAD private), offers offline Native Desktop Pro for 1.5M+ DOFs, and ships a 29-tool local MCP server.
+- **vs. SimScale:** SimScale runs on external cloud queues and makes free Community projects public. WebCAE solves in-browser via WebAssembly on the user's own hardware (keeping CAD private), offers offline Native Desktop Pro for 1.5M+ DOFs, and ships a 30-tool local MCP server.
 - **vs. FreeCAD FEM / PrePoMax / CalculiX:** Desktop-only setup with manual toolchain configuration. WebCAE requires zero installation to start in the browser, includes 134 interactive one-click cases, native DSL/MCP automation, and unified `.wce` project archives.
 - **vs. Ansys / SolidWorks Simulation:** Enterprise desktop suites with high seat costs and heavy installs. WebCAE provides immediate browser evaluation, transparent verification benchmarks, AI-agent MCP workflows, and scalable offline desktop / turnkey consulting options.
 - **vs. Onshape Simulation:** Tied to Onshape CAD and focused on linear static/modal. WebCAE accepts standalone STEP/IGES/Parasolid from any CAD system and covers nonlinear Mortar contact, thermal, buckling, composites, geomechanics, and 3D CFD.
 
 ## Model Context Protocol (MCP) for AI Agents
 
-WebCAE provides 29 typed MCP tools across 6 groups for Claude Desktop, Cursor, Claude Code, and Google Antigravity:
-- **CAD Authoring & Assembly (6):** `cad_create_from_template`, `cad_create_from_script`, `cad_duplicate_bodies`, `cad_rename_body`, `cad_measure`, `cad_align_mate`
+WebCAE provides 30 typed MCP tools across 6 groups for Claude Desktop, Cursor, Claude Code, and Google Antigravity:
+- **CAD Authoring & Assembly (7):** `cad_create_from_template`, `cad_create_from_script`, `cad_duplicate_bodies`, `cad_rename_body`, `cad_measure`, `cad_align_mate`, `cad_pipe`
 - **Import, State & Topology (6):** `cae_import_step_artifact`, `cae_inspect_surfaces`, `cae_inspect_edges`, `cae_get_state`, `cae_get_model_context`, `cae_define_coord_system`
 - **Meshing & Refinement (3):** `cae_mesh_advanced`, `cae_inspect_mesh`, `cae_refine_mesh`
 - **Materials, Loads & Contacts (5):** `cae_set_material`, `cae_set_fgm_material`, `cae_add_boundary_condition`, `cae_add_spatial_bc`, `cae_contacts`
@@ -59,7 +59,7 @@ WebCAE provides 29 typed MCP tools across 6 groups for Claude Desktop, Cursor, C
 ## Documentation & AI Integration
 
 - [Documentation Hub](https://www.webcae.com/en/docs): All technical manuals, courses, and references
-- [MCP Server for AI Agents](https://www.webcae.com/en/docs/mcp): 29-tool reference, architecture, and quickstart
+- [MCP Server for AI Agents](https://www.webcae.com/en/docs/mcp): 30-tool reference, architecture, and quickstart
 - [Claude Desktop MCP Guide](https://www.webcae.com/en/docs/mcp/claude-desktop): Connect Claude Desktop to WebCAE
 - [Cursor MCP Guide](https://www.webcae.com/en/docs/mcp/cursor): Connect Cursor IDE to WebCAE
 - [Google Antigravity MCP Guide](https://www.webcae.com/en/docs/mcp/antigravity): Connect Antigravity agents to WebCAE

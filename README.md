@@ -1,11 +1,11 @@
 # WebCAE MCP Server — AI-Native FEA, CAD & 3D CFD Simulation
 
 [![Website](https://img.shields.io/badge/Website-webcae.com-0ea5e9)](https://www.webcae.com/en)
-[![MCP Docs](https://img.shields.io/badge/MCP%20Docs-29%20Tools-10b981)](https://www.webcae.com/en/docs/mcp)
+[![MCP Docs](https://img.shields.io/badge/MCP%20Docs-30%20Tools-10b981)](https://www.webcae.com/en/docs/mcp)
 [![Web App](https://img.shields.io/badge/Web%20App-app.webcae.com-6366f1)](https://app.webcae.com)
 [![Verification](https://img.shields.io/badge/Benchmarks-40%20NAFEMS%2FAnalytical-f59e0b)](https://www.webcae.com/en/verification)
 
-**WebCAE MCP Server** exposes **29 strictly typed Model Context Protocol (MCP) tools** that let AI agents (**Claude Desktop**, **Cursor**, **Claude Code**, **Google Antigravity**) autonomously author parametric 3D CAD, import STEP assemblies, inspect persistent B-Rep topology, generate FEA meshes, configure materials and Mortar contacts, validate setups, run structural/thermal/modal/multiphysics solvers, probe peak stresses, and capture 3D viewport screenshots.
+**WebCAE MCP Server** exposes **30 strictly typed Model Context Protocol (MCP) tools** that let AI agents (**Claude Desktop**, **Cursor**, **Claude Code**, **Google Antigravity**) autonomously author parametric 3D CAD, import STEP assemblies, inspect persistent B-Rep topology, generate FEA meshes, configure materials and Mortar contacts, validate setups, run structural/thermal/modal/multiphysics solvers, probe peak stresses, and capture 3D viewport screenshots.
 
 > **Why WebCAE?**
 > WebCAE compiles its C++ finite-element engine to **WebAssembly (WASM)** so models solve locally in the browser with zero install and full CAD privacy — and scales to offline **Native Desktop Pro** (Windows, macOS, Linux, 1.5M+ DOFs) and 3D CFD (SU2 FVM).
@@ -58,9 +58,9 @@ Full setup guides for each client:
 
 ---
 
-## Complete 29-Tool MCP Reference
+## Complete 30-Tool MCP Reference
 
-### 1. CAD Authoring & Assembly (6 tools)
+### 1. CAD Authoring & Assembly (7 tools)
 | Tool | Description |
 |---|---|
 | `cad_create_from_template` | Generate parametric 3D B-Rep CAD solids via `build123d` + Open CASCADE from industrial templates. |
@@ -69,6 +69,7 @@ Full setup guides for each client:
 | `cad_rename_body` | Assign engineering names to single or multiple assembly parts. |
 | `cad_measure` | Compute volume, surface area, COG, bounding box, min wall thickness, and assembly interference/gaps. |
 | `cad_align_mate` | Align or mate assembly faces (`coincident`, `concentric`, `parallel`, `perpendicular`, `distance`, `angle`) via `surface number N`. |
+| `cad_pipe` | Build a parametric 3D CAD solid via a Pipe-DSL expression or template (`flange`, `bracket`, `enclosure`, `stepped_shaft`) on `occt` (B-Rep + STEP) or `manifold` (fast WASM). |
 
 ### 2. Import, State & Topology (6 tools)
 | Tool | Description |
@@ -129,7 +130,7 @@ The agent executes a deterministic loop:
 
 - **Platform Home:** https://www.webcae.com/en
 - **Browser Web App (Free WASM Sandbox):** https://app.webcae.com
-- **MCP Documentation (29 Tools & 13 Guides):** https://www.webcae.com/en/docs/mcp
+- **MCP Documentation (30 Tools & 13 Guides):** https://www.webcae.com/en/docs/mcp
 - **Interactive Showcase (134 FEA & CFD Cases):** https://www.webcae.com/en/showcase
 - **Verification Matrix (40 Benchmarks):** https://www.webcae.com/en/verification
 - **Free WebCAE Academy & Certifications:** https://www.webcae.com/en/academy

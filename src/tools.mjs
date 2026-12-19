@@ -168,6 +168,55 @@ export const TOOLS = [
     }
   },
   {
+    "name": "cad_pipe",
+    "description": "Builds a parametric 3D CAD solid via a Pipe-DSL expression or built-in template (flange, bracket, enclosure, stepped_shaft) using the WebCAE Dual CAD Engine: occt (exact B-Rep with STEP export) or manifold (fast WASM mesh generation).",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "engine": {
+          "type": "string",
+          "enum": [
+            "occt",
+            "manifold"
+          ],
+          "default": "occt",
+          "description": "CAD engine: occt (B-Rep) or manifold (fast WASM)"
+        },
+        "segments": {
+          "type": "integer",
+          "minimum": 16,
+          "maximum": 256,
+          "default": 64,
+          "description": "Number of circular segments for manifold (16..256)"
+        },
+        "template": {
+          "type": "string",
+          "enum": [
+            "flange",
+            "bracket",
+            "enclosure",
+            "stepped_shaft"
+          ],
+          "description": "Parametric template name"
+        },
+        "params": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "Template parameters"
+        },
+        "expr": {
+          "type": "string",
+          "description": "Pipe-DSL expression (used when template is omitted)"
+        },
+        "outDirName": {
+          "type": "string",
+          "description": "Subdirectory name for the STEP artifact (occt only)"
+        }
+      },
+      "additionalProperties": true
+    }
+  },
+  {
     "name": "cae_import_step_artifact",
     "description": "Imports a STEP B-Rep file or base64 payload directly into the active WebCAE 3D canvas with automatic topology numbering journal alignment and optional manifest metadata.",
     "inputSchema": {
